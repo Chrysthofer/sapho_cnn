@@ -1,0 +1,119 @@
+#PRNAME cnn_features
+#NUBITS 32
+#NBMANT 23
+#NBEXPO 8
+#NDSTAC 64
+#SDEPTH 16
+#NUIOIN 1
+#NUIOOU 1
+#NUGAIN 128
+
+// Conv1 + Conv2 da CNN (BatchNorm fundido em export_sapho.py).
+// Le 7 amostras via fin(0), emite 112 features via fout(0).
+
+float conv1_W[160]  "conv1_W.txt";
+float conv1_b[32]   "conv1_b.txt";
+float conv2_W[1536] "conv2_W.txt";
+float conv2_b[16]   "conv2_b.txt";
+
+float in_buf[7];
+float buf_conv1[7][32];
+float buf_conv2[7][16];
+
+int pos;
+int fx;
+int kx;
+int cx;
+int src;
+int ii;
+int px;
+int jx;
+float acc;
+float tmp;
+
+void conv1_layer()
+{
+    pos = 0;
+    while (pos < 7)
+    {
+        fx = 0;
+        while (fx < 32)
+        {
+            acc = conv1_b[fx];
+            kx = 0;
+            while (kx < 5)
+            {
+                src = pos + kx - 2;
+                if (src >= 0 && src < 7)
+                {
+                    tmp = in_buf[src] * conv1_W[fx*5 + kx];
+                    acc = acc + tmp;
+                }
+                kx = kx + 1;
+            }
+            buf_conv1[pos][fx] = pset(acc);
+            fx = fx + 1;
+        }
+        pos = pos + 1;
+    }
+}
+
+void conv2_layer()
+{
+    pos = 0;
+    while (pos < 7)
+    {
+        fx = 0;
+        while (fx < 16)
+        {
+            acc = conv2_b[fx];
+            kx = 0;
+            while (kx < 3)
+            {
+                src = pos + kx - 1;
+                if (src >= 0 && src < 7)
+                {
+                    cx = 0;
+                    while (cx < 32)
+                    {
+                        tmp = buf_conv1[src][cx] * conv2_W[(fx*3 + kx)*32 + cx];
+                        acc = acc + tmp;
+                        cx = cx + 1;
+                    }
+                }
+                kx = kx + 1;
+            }
+            buf_conv2[pos][fx] = pset(acc);
+            fx = fx + 1;
+        }
+        pos = pos + 1;
+    }
+}
+
+void main()
+{
+    while (1)
+    {
+        ii = 0;
+        while (ii < 7)
+        {
+            in_buf[ii] = fin(0);
+            ii = ii + 1;
+        }
+
+        conv1_layer();
+        conv2_layer();
+
+        px = 0;
+        while (px < 7)
+        {
+            jx = 0;
+            while (jx < 16)
+            {
+                fout(0, buf_conv2[px][jx]);
+                jx = jx + 1;
+            }
+            px = px + 1;
+        }
+    }
+}
