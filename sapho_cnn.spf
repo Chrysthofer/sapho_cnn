@@ -2,21 +2,23 @@
   "metadata": {
     "projectName": "sapho_cnn",
     "createdAt": "2026-06-03T21:23:49.345Z",
-    "lastModified": "2026-06-03T21:52:34.345Z",
+    "lastModified": "2026-06-04T02:07:05.911Z",
     "computerName": "XPS8930DUQ",
     "appVersion": "6.3.2",
-    "projectPath": "C:\\Users\\LCOM\\Desktop\\sapho_cnn",
-    "lastOpened": "2026-06-03T21:23:50.434Z"
+    "projectPath": "C:\\Users\\LCOM\\Documents\\Github\\sapho_cnn",
+    "lastOpened": "2026-06-04T01:49:26.567Z"
   },
   "structure": {
-    "basePath": "C:\\Users\\LCOM\\Desktop\\sapho_cnn",
+    "basePath": "C:\\Users\\LCOM\\Documents\\Github\\sapho_cnn",
     "folders": [],
     "processors": [
       {
-        "name": "cnn_features"
+        "name": "cnn_features",
+        "exists": true
       },
       {
-        "name": "cnn_head"
+        "name": "cnn_head",
+        "exists": true
       }
     ],
     "topLevelFile": "cnn_top.v",

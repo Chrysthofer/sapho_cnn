@@ -44,9 +44,9 @@ module cnn_test ();
     reg signed [31:0] sample_buf = 0;
 
     initial begin
-        fin_fp        = $fopen("test_input_sapho.txt",   "r");
-        fout_int_fp   = $fopen("test_output_sapho.txt",  "w");
-        fout_float_fp = $fopen("test_output_float.txt",  "w");
+        fin_fp        = $fopen("C:/Users/LCOM/Documents/Github/sapho_cnn/test_input_sapho.txt",  "r");
+        fout_int_fp   = $fopen("C:/Users/LCOM/Documents/Github/sapho_cnn/test_output_sapho.txt", "w");
+        fout_float_fp = $fopen("C:/Users/LCOM/Documents/Github/sapho_cnn/test_output_float.txt", "w");
         if (fin_fp == 0) begin
             $display("ERRO: nao consegui abrir test_input_sapho.txt");
             $finish;
@@ -97,8 +97,8 @@ module cnn_test ();
     initial begin
         $dumpfile("cnn_test.vcd");
         $dumpvars(0, cnn_test);
-        #20000000;
-        $display("TIMEOUT: simulacao excedeu 20 ms. Capturadas %0d/20.", n_out);
+        #80000000;
+        $display("TIMEOUT: simulacao excedeu 80 ms. Capturadas %0d/20.", n_out);
         $finish;
     end
 

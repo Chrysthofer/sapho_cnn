@@ -63,8 +63,8 @@ processor#(.NUBITS(32),
 .CAL(1),
 .F2I(1),
 .OUT(1),
-.DFILE("C:/Users/LCOM/Desktop/sapho_cnn/cnn_features/Hardware/cnn_features_data.mif"),
-.IFILE("C:/Users/LCOM/Desktop/sapho_cnn/cnn_features/Hardware/cnn_features_inst.mif"))
+.DFILE("C:/Users/LCOM/Documents/Github/sapho_cnn/cnn_features/Hardware/cnn_features_data.mif"),
+.IFILE("C:/Users/LCOM/Documents/Github/sapho_cnn/cnn_features/Hardware/cnn_features_inst.mif"))
 
 `ifdef YANC_SIM_VIS
 p_cnn_features (clk, rst, in, out, addr_in, addr_out, proc_req_in, proc_out_en, itr, cheguei, mem_wr, mem_addr_wr,pc_sim_val);

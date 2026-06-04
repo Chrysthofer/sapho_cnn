@@ -38,7 +38,7 @@ reg req_in_0 = 0;
 
 // open a file for reading on each port
 initial begin
-    data_in_0 = $fopen("C:/Users/LCOM/Desktop/sapho_cnn/cnn_features/Simulation/input_0.txt", "r"); // place your input data in this file
+    data_in_0 = $fopen("C:/Users/LCOM/Documents/Github/sapho_cnn/cnn_features/Simulation/input_0.txt", "r"); // place your input data in this file
 end
 
 // decode input ports
@@ -65,7 +65,7 @@ reg out_en_0 = 0;
 
 // open a file for writing on each port
 initial begin
-    data_out_0 = $fopen("C:/Users/LCOM/Desktop/sapho_cnn/cnn_features/Simulation/output_0.txt", "w"); // check the output data in this file
+    data_out_0 = $fopen("C:/Users/LCOM/Documents/Github/sapho_cnn/cnn_features/Simulation/output_0.txt", "w"); // check the output data in this file
 end
 
 // decode output ports
