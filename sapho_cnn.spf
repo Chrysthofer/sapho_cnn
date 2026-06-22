@@ -2,59 +2,44 @@
   "metadata": {
     "projectName": "sapho_cnn",
     "createdAt": "2026-06-03T21:23:49.345Z",
-    "lastModified": "2026-06-04T02:07:05.911Z",
+    "lastModified": "2026-06-22T21:10:13.099Z",
     "computerName": "XPS8930DUQ",
     "appVersion": "6.3.2",
-    "projectPath": "C:\\Users\\LCOM\\Documents\\Github\\sapho_cnn",
-    "lastOpened": "2026-06-04T01:49:26.567Z"
+    "projectPath": "C:\\Users\\chrys\\Desktop\\CNN\\sapho_cnn",
+    "lastOpened": "2026-06-22T21:04:14.756Z"
   },
   "structure": {
-    "basePath": "C:\\Users\\LCOM\\Documents\\Github\\sapho_cnn",
+    "basePath": "C:\\Users\\chrys\\Desktop\\CNN\\sapho_cnn",
     "folders": [],
     "processors": [
       {
-        "name": "cnn_features",
-        "exists": true
-      },
-      {
-        "name": "cnn_head",
-        "exists": true
+        "name": "cnn_sapho"
       }
     ],
-    "topLevelFile": "cnn_top.v",
-    "testbenchFile": "cnn_test.v",
+    "topLevelFile": "cnn_sapho_top.v",
+    "testbenchFile": "cnn_sapho_test.v",
     "synthesizableFiles": [
       {
-        "name": "cnn_features.v",
-        "path": "cnn_features\\Hardware\\cnn_features.v",
-        "isTopLevel": false
-      },
-      {
-        "name": "cnn_head.v",
-        "path": "cnn_head\\Hardware\\cnn_head.v",
-        "isTopLevel": false
-      },
-      {
-        "name": "cnn_top.v",
-        "path": "cnn_top.v",
+        "name": "cnn_sapho_top.v",
+        "path": "cnn_sapho_top.v",
         "isTopLevel": true
+      },
+      {
+        "name": "cnn_sapho.v",
+        "path": "cnn_sapho\\Hardware\\cnn_sapho.v",
+        "isTopLevel": false
       }
     ],
     "testbenchFiles": [
       {
-        "name": "cnn_features_tb.v",
-        "path": "cnn_features\\Simulation\\cnn_features_tb.v",
-        "isTopLevel": false
-      },
-      {
-        "name": "cnn_head_tb.v",
-        "path": "cnn_head\\Simulation\\cnn_head_tb.v",
-        "isTopLevel": false
-      },
-      {
-        "name": "cnn_test.v",
-        "path": "cnn_test.v",
+        "name": "cnn_sapho_test.v",
+        "path": "cnn_sapho_test.v",
         "isTopLevel": true
+      },
+      {
+        "name": "cnn_sapho_tb.v",
+        "path": "cnn_sapho\\Simulation\\cnn_sapho_tb.v",
+        "isTopLevel": false
       }
     ]
   }

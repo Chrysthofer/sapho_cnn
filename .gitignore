@@ -1,0 +1,14 @@
+# Gerados pela compilacao/simulacao do SAPHO (cada PC recria) -------------
+cnn_sapho/Hardware/
+cnn_sapho/Simulation/
+cnn_sapho/Software/*.asm
+cnn_sapho/test_output_*.txt
+
+# Scripts de geracao (NAO necessarios: os pesos/entradas ja vao fixos) -----
+gen_cnn_weights.py
+export_sapho.py
+
+# Scratch / Python --------------------------------------------------------
+_deliver/
+__pycache__/
+*.pyc
