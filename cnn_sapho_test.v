@@ -38,9 +38,9 @@ module cnn_sapho_test ();
     always @(posedge clk) if (out_en) begin
         $fdisplay(fout_int_fp, "%0d", out_data); $fflush(fout_int_fp);
         v_dec = $itor(out_data) / 1048576.0;          // descala (SCALE_OUT = 2^20)
-        $fdisplay(fout_flt_fp, "%f", v_dec); $fflush(fout_flt_fp);
+        $fdisplay(fout_flt_fp, "%.10f", v_dec); $fflush(fout_flt_fp);  // 10 casas (igual ao expected)
         n = n + 1;
-        $display("[OUT #%0d] raw=%0d  pred=%f", n, out_data, v_dec);
+        $display("[OUT #%0d] raw=%0d  pred=%.10f", n, out_data, v_dec);
         if (n >= 20) begin $display("Info: 20 predicoes. Fim."); $finish; end
     end
 
