@@ -2,18 +2,20 @@
   "metadata": {
     "projectName": "sapho_cnn",
     "createdAt": "2026-06-03T21:23:49.345Z",
-    "lastModified": "2026-06-22T21:10:13.099Z",
+    "lastModified": "2026-07-03T22:38:05.996Z",
     "computerName": "XPS8930DUQ",
     "appVersion": "6.3.2",
     "projectPath": "C:\\Users\\chrys\\Desktop\\CNN\\sapho_cnn",
-    "lastOpened": "2026-06-22T21:04:14.756Z"
+    "lastOpened": "2026-07-03T23:36:13.397Z"
   },
   "structure": {
     "basePath": "C:\\Users\\chrys\\Desktop\\CNN\\sapho_cnn",
     "folders": [],
     "processors": [
       {
-        "name": "cnn_sapho"
+        "name": "cnn_sapho",
+        "exists": true,
+        "numClocks": 2000000
       }
     ],
     "topLevelFile": "cnn_sapho_top.v",
